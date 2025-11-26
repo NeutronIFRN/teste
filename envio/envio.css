@@ -1,0 +1,10 @@
+* {
+   font-family: 'Roboto';
+}
+a {
+    text-decoration: none;
+    background: radial-gradient(circle at center, #ffffff, #0059ff, #fffb00, #00c90a);
+    color: #fff;
+    padding: 5px 40px;
+    border-radius: 5px;
+}
